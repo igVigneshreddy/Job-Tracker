@@ -150,9 +150,11 @@ foreach ($item in $samples) {
 
 ## Screenshots
 
-[screenshots/Screenshot%202026-12-30%20031415.png]
-[screenshots/Screenshot%202026-12-30%20031427.png]
-[screenshots/Screenshot%202026-12-30%20031438.png]
+<img src="screenshots/Screenshot%202026-12-30%20031415.png" alt="TrackHire Dashboard" width="100%" />
+
+<img src="screenshots/Screenshot%202026-12-30%20031427.png" alt="Add Application Form" width="100%" />
+
+<img src="screenshots/Screenshot%202026-12-30%20031438.png" alt="Applications Table" width="100%" />
 
 ## Testing Checklist
 
